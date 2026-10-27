@@ -14,7 +14,18 @@ cues alone — cutting reaction latency in chain-collision scenarios.
   deceleration
 - Nearby vehicles receive the signal and surface an early warning
 - Designed for low-latency, real-time alerting in dense traffic
+- 
+## Expected Output
 
+- Detects a potential sudden-braking event.
+- Sends a braking alert to nearby connected vehicles in the intended system design.
+- Aims to provide an early warning to help reduce collision risk.
+
+**Demo Status:** Actual execution screenshots and measured test results are not currently included in this repository.
+
+## Technologies Used
+
+ESP32, Sensors, V2V Communication, C/C++, IoT, SUMO Simulation.
 ## Status
 This repository documents the project design and outcomes. Full source code
 is being reorganized for public release — reach out if you'd like early access
