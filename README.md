@@ -14,7 +14,6 @@ cues alone — cutting reaction latency in chain-collision scenarios.
   deceleration
 - Nearby vehicles receive the signal and surface an early warning
 - Designed for low-latency, real-time alerting in dense traffic
-- 
 ## Expected Output
 
 - Detects a potential sudden-braking event.
